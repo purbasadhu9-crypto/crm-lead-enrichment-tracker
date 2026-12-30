@@ -17,3 +17,9 @@ A Python data-enrichment pipeline and interactive Streamlit dashboard for dedupl
 
 ```powershell
 python -m pip install -r requirements.txt
+```
+## Sample Output
+
+
+![Dashboard Overview](dashboard_1.png)
+![Filtered Leads View](dashboard_2.png)
